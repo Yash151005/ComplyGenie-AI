@@ -1,0 +1,42 @@
+[
+  {
+    "id": "query_001",
+    "query": "We manufacture Portland cement for use in concrete construction. What BIS standards should we comply with?"
+  },
+  {
+    "id": "query_002",
+    "query": "Our company produces concrete for building structures. Which standards apply to our production?"
+  },
+  {
+    "id": "query_003",
+    "query": "I am making steel reinforcement bars for construction projects. What Indian standards must I follow?"
+  },
+  {
+    "id": "query_004",
+    "query": "We supply coarse and fine aggregates for concrete production. What specifications are required by BIS?"
+  },
+  {
+    "id": "query_005",
+    "query": "Manufacturing concrete blocks and pavers for building applications. Which standards are mandatory?"
+  },
+  {
+    "id": "query_006",
+    "query": "Producing clay bricks for construction. What are the BIS requirements and specifications?"
+  },
+  {
+    "id": "query_007",
+    "query": "We design and construct multi-story residential buildings. What design standards and codes apply?"
+  },
+  {
+    "id": "query_008",
+    "query": "Installing and supplying building hardware like doors, windows, and locks. What standards should we follow?"
+  },
+  {
+    "id": "query_009",
+    "query": "Calculating structural loads and design loads for building design. Which standard is applicable?"
+  },
+  {
+    "id": "query_010",
+    "query": "Producing precast concrete elements and structural components. What specifications are required?"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "query_001",
+    "expected_standards": ["IS 3956:2021", "IS 456:2000", "IS 4031:2013"]
+  },
+  {
+    "id": "query_002",
+    "expected_standards": ["IS 456:2000", "IS 383:2016", "IS 1199:1959"]
+  },
+  {
+    "id": "query_003",
+    "expected_standards": ["IS 1786:2015", "IS 456:2000", "IS 1139:2016"]
+  },
+  {
+    "id": "query_004",
+    "expected_standards": ["IS 383:2016", "IS 2116:1980", "IS 875:2015"]
+  },
+  {
+    "id": "query_005",
+    "expected_standards": ["IS 2185:2019", "IS 456:2000", "IS 3956:2021"]
+  },
+  {
+    "id": "query_006",
+    "expected_standards": ["IS 3495:2008", "IS 1077:2016", "IS 875:2015"]
+  },
+  {
+    "id": "query_007",
+    "expected_standards": ["IS 875:2015", "IS 456:2000", "IS 1893:2016"]
+  },
+  {
+    "id": "query_008",
+    "expected_standards": ["IS 1199:1959", "IS 6313:2016", "IS 875:2015"]
+  },
+  {
+    "id": "query_009",
+    "expected_standards": ["IS 875:2015", "IS 1893:2016", "IS 456:2000"]
+  },
+  {
+    "id": "query_010",
+    "expected_standards": ["IS 456:2000", "IS 13369:2016", "IS 3956:2021"]
+  }
+]
